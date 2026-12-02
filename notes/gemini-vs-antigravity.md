@@ -1,6 +1,6 @@
 # 两个我都装了，其实一个就够
 
-> 在线阅读：[https://ai-engineering-notes.pages.dev/notes/gemini-vs-antigravity/](https://ai-engineering-notes.pages.dev/notes/gemini-vs-antigravity/)
+> 在线阅读：[https://jddcai.com/notes/gemini-vs-antigravity/](https://jddcai.com/notes/gemini-vs-antigravity/)
 
 黑五 Google AI 打折，我顺手充了个 Pro。充完准备开用，第一步就卡住了。
 

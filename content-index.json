@@ -1,5 +1,5 @@
 {
-  "site_url": "https://ai-engineering-notes.pages.dev",
+  "site_url": "https://jddcai.com",
   "repo_url": "https://github.com/jddcai/ai-engineering-notes",
   "articles": [
     {
@@ -42,7 +42,7 @@
       "reading_minutes": 8,
       "file": "posts/optimize-workflow-not-code.md",
       "route": "/posts/optimize-workflow-not-code/",
-      "cover": "assets/images/optimize-workflow-not-code/context-hub.webp",
+      "cover": "assets/images/optimize-workflow-not-code/fix-output-vs-process.webp",
       "cards": [],
       "references": []
     },
@@ -60,7 +60,7 @@
       "reading_minutes": 8,
       "file": "posts/ai-refactoring.md",
       "route": "/posts/ai-refactoring/",
-      "cover": "assets/images/ai-refactoring/agent-loop.webp",
+      "cover": "assets/images/ai-refactoring/refactor-pipeline.webp",
       "cards": [],
       "references": []
     },

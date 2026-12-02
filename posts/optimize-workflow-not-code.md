@@ -1,6 +1,6 @@
 # AI 写得越快，为什么越该优化流程？
 
-> 在线阅读：[https://ai-engineering-notes.pages.dev/posts/optimize-workflow-not-code/](https://ai-engineering-notes.pages.dev/posts/optimize-workflow-not-code/)
+> 在线阅读：[https://jddcai.com/posts/optimize-workflow-not-code/](https://jddcai.com/posts/optimize-workflow-not-code/)
 
 2026 年 7 月，Anthropic 复盘了一次用 Claude Code 完成的大规模代码重构：Bun 的创始人把大约 100 万行 Zig 代码，在不到两周内迁到 Rust。
 

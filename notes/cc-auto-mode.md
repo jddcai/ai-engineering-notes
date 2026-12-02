@@ -1,6 +1,6 @@
 # Claude Code 最被低估的功能
 
-> 在线阅读：[https://ai-engineering-notes.pages.dev/notes/cc-auto-mode/](https://ai-engineering-notes.pages.dev/notes/cc-auto-mode/)
+> 在线阅读：[https://jddcai.com/notes/cc-auto-mode/](https://jddcai.com/notes/cc-auto-mode/)
 
 ## 痛点：权限疲劳 😩
 

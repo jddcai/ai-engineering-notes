@@ -1,6 +1,6 @@
 # AI 时代如何重构代码？
 
-> 在线阅读：[https://ai-engineering-notes.pages.dev/posts/ai-refactoring/](https://ai-engineering-notes.pages.dev/posts/ai-refactoring/)
+> 在线阅读：[https://jddcai.com/posts/ai-refactoring/](https://jddcai.com/posts/ai-refactoring/)
 
 对于程序员而言，重构代码是绕不过去的话题。众所周知，随着业务的迭代，设计之初的代码架构总有一天是无法满足要求的。
 

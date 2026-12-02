@@ -1,6 +1,6 @@
 # 如何生成好看的文字图片
 
-> 在线阅读：[https://ai-engineering-notes.pages.dev/notes/marp-intro/](https://ai-engineering-notes.pages.dev/notes/marp-intro/)
+> 在线阅读：[https://jddcai.com/notes/marp-intro/](https://jddcai.com/notes/marp-intro/)
 
 发现一个工具可把文字生成图片：Marp，特别适合大段文字生成多个图片的场景。
 

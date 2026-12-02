@@ -1,6 +1,6 @@
 # 按下回车，Claude 做了什么？
 
-> 在线阅读：[https://ai-engineering-notes.pages.dev/notes/cc-internals/](https://ai-engineering-notes.pages.dev/notes/cc-internals/)
+> 在线阅读：[https://jddcai.com/notes/cc-internals/](https://jddcai.com/notes/cc-internals/)
 
 ## 反常识：模型是「失忆」的 🧠
 

@@ -1,6 +1,6 @@
 # 拆解 Claude Code 的引擎
 
-> 在线阅读：[https://ai-engineering-notes.pages.dev/notes/cc-agentic-loop/](https://ai-engineering-notes.pages.dev/notes/cc-agentic-loop/)
+> 在线阅读：[https://jddcai.com/notes/cc-agentic-loop/](https://jddcai.com/notes/cc-agentic-loop/)
 
 ## 循环长这样 🔄
 

@@ -1,6 +1,6 @@
 # Claude 官方删掉 80% 提示词
 
-> 在线阅读：[https://ai-engineering-notes.pages.dev/notes/context-engineering-claude5/](https://ai-engineering-notes.pages.dev/notes/context-engineering-claude5/)
+> 在线阅读：[https://jddcai.com/notes/context-engineering-claude5/](https://jddcai.com/notes/context-engineering-claude5/)
 
 ## 删掉 80%，评测没降 📉
 

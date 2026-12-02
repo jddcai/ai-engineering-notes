@@ -2,8 +2,8 @@
 
 一线开发者的 **AI 工程实践手记**——不强分死板目录，深度方法论写成长文，工具实测与机制拆解做成可翻阅的图文卡片。
 
-- **在线阅读（推荐，支持明暗切换与滑卡浏览）**：[https://ai-engineering-notes.pages.dev](https://ai-engineering-notes.pages.dev)
-- **LLM 索引**：[`llms.txt`](https://ai-engineering-notes.pages.dev/llms.txt)
+- **在线阅读（推荐，支持明暗切换与滑卡浏览）**：[https://jddcai.com](https://jddcai.com)
+- **LLM 索引**：[`llms.txt`](https://jddcai.com/llms.txt)
 - **当前收录**：共 9 篇（深度长文 2 篇 · 图文手记 7 篇）
 
 ---

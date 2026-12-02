@@ -1,6 +1,6 @@
 # Mac 用 Claude 的 3 种方式
 
-> 在线阅读：[https://ai-engineering-notes.pages.dev/notes/mac-claude-3-ways/](https://ai-engineering-notes.pages.dev/notes/mac-claude-3-ways/)
+> 在线阅读：[https://jddcai.com/notes/mac-claude-3-ways/](https://jddcai.com/notes/mac-claude-3-ways/)
 
 ![cover](../assets/images/mac-claude-3-ways/cover.webp)
 
