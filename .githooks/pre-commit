@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""公开内容仓 ai-engineering-notes 提交前安全与体积拦截。
+
+个人／公司相关规则在 ~/.config/git-guard/private.json（只在本机，不进仓库），存在时自动加载。
+"""
+
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+MAX_FILE_KB = 500
+ALLOWED_ROOT_DIRS = {"posts", "notes", "assets", ".githooks", ".github"}
+ALLOWED_ROOT_FILES = {"README.md", "content-index.json", ".gitignore"}
+FORBIDDEN_NAMES = {"资料.md", "进度.md", "评论区素材.md", "选题池.md", "踩坑素材.md"}
+UNCOMPRESSED_IMG_EXTS = {".png", ".jpg", ".jpeg", ".bmp", ".tiff"}
+
+SECRET_PATTERNS = [
+    (re.compile(r"sk-[A-Za-z0-9_-]{20,}"), "疑似 API Key (sk-...)"),
+    (re.compile(r"ghp_[A-Za-z0-9]{20,}"), "疑似 GitHub Token (ghp_...)"),
+    (re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----"), "私钥内容"),
+]
+PRIVATE_CONFIG_PATH = Path.home() / ".config/git-guard/private.json"
+
+
+def load_private_patterns() -> list:
+    if not PRIVATE_CONFIG_PATH.exists():
+        return []
+    cfg = json.loads(PRIVATE_CONFIG_PATH.read_text(encoding="utf-8"))
+    return [(re.compile(x["pattern"], re.I), x["reason"]) for x in cfg.get("extra_patterns", [])]
+
+
+def get_staged_files() -> list[str]:
+    out = subprocess.check_output(
+        ["git", "diff", "--cached", "--name-only", "--diff-filter=ACMR"],
+        text=True,
+    )
+    return [line.strip() for line in out.splitlines() if line.strip()]
+
+
+def main() -> int:
+    errors: list[str] = []
+    files = get_staged_files()
+    patterns = SECRET_PATTERNS + load_private_patterns()
+
+    for rel in files:
+        p = Path(rel)
+        parts = p.parts
+        if not p.exists():
+            continue
+
+        # 1. 目录/文件白名单拦截
+        if len(parts) == 1:
+            if parts[0] not in ALLOWED_ROOT_FILES:
+                errors.append(f"[目录白名单] 禁止在根目录提交: {rel}")
+        else:
+            if parts[0] not in ALLOWED_ROOT_DIRS:
+                errors.append(f"[目录白名单] 不允许的顶层目录: {rel}")
+
+        if p.name in FORBIDDEN_NAMES:
+            errors.append(f"[敏感草稿] 禁止提交内部工作文件: {rel}")
+
+        # 2. 单文件体积红线（500KB）
+        size_kb = p.stat().st_size / 1024
+        if size_kb > MAX_FILE_KB:
+            errors.append(f"[体积超标] {rel} ({size_kb:.1f}KB > {MAX_FILE_KB}KB)")
+
+        # 3. 图片格式红线（assets 下仅允许 webp/svg/gif）
+        if parts[0] == "assets" and p.suffix.lower() in UNCOMPRESSED_IMG_EXTS:
+            errors.append(f"[未压缩图片] {rel} 请先转为 WebP 再提交")
+
+        # 4. 文本文件密钥与内网链接扫描
+        if p.suffix.lower() in {".md", ".json", ".txt", ".yaml", ".yml"}:
+            text = p.read_text(encoding="utf-8", errors="ignore")
+            for pat, reason in patterns:
+                if pat.search(text):
+                    errors.append(f"[隐私拦截] {rel} 命中: {reason}")
+
+    if errors:
+        print("❌ [ai-engineering-notes pre-commit] 拦截到以下问题：", file=sys.stderr)
+        for err in errors:
+            print(f"  - {err}", file=sys.stderr)
+        return 1
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

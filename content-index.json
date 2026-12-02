@@ -1,0 +1,301 @@
+{
+  "site_url": "https://ai-engineering-notes.pages.dev",
+  "repo_url": "https://github.com/jddcai/ai-engineering-notes",
+  "articles": [
+    {
+      "slug": "gemini-vs-antigravity",
+      "kind": "cards",
+      "date": "2026-11-28",
+      "title": "两个我都装了，其实一个就够",
+      "summary": "黑五充了 Google AI Pro，第一步就卡住：Gemini 和 Antigravity 两个 app 到底装哪个？查了一圈才知道，一个是问答助手，一个是帮你写代码的代理。两个都装下来用了一遍，结果发现 Gemini app 右上角就能切到 Antigravity，界面几乎一样。现在我只开一个 Gemini app，聊天和写代码来回切。",
+      "tags": [
+        "Gemini",
+        "Antigravity",
+        "GoogleAI",
+        "AI工具选型"
+      ],
+      "reading_minutes": 2,
+      "file": "notes/gemini-vs-antigravity.md",
+      "route": "/notes/gemini-vs-antigravity/",
+      "cover": "assets/cards/gemini-vs-antigravity/card-01.webp",
+      "cards": [
+        "assets/cards/gemini-vs-antigravity/card-01.webp",
+        "assets/cards/gemini-vs-antigravity/card-02.webp",
+        "assets/cards/gemini-vs-antigravity/card-03.webp",
+        "assets/cards/gemini-vs-antigravity/card-04.webp",
+        "assets/cards/gemini-vs-antigravity/card-05.webp"
+      ],
+      "references": [],
+      "caption_file": "notes/gemini-vs-antigravity.caption.md"
+    },
+    {
+      "slug": "optimize-workflow-not-code",
+      "kind": "essay",
+      "date": "2026-08-08",
+      "title": "AI 写得越快，为什么越该优化流程？",
+      "summary": "2026 年 7 月，Anthropic 复盘了一次用 Claude Code 完成的大规模代码重构：Bun 的创始人把大约 100 万行 Zig 代码，在不到两周内迁到 Rust。",
+      "tags": [
+        "AI工作流",
+        "工程实践",
+        "团队协作"
+      ],
+      "reading_minutes": 8,
+      "file": "posts/optimize-workflow-not-code.md",
+      "route": "/posts/optimize-workflow-not-code/",
+      "cover": "assets/images/optimize-workflow-not-code/context-hub.webp",
+      "cards": [],
+      "references": []
+    },
+    {
+      "slug": "ai-refactoring",
+      "kind": "essay",
+      "date": "2026-08-01",
+      "title": "AI 时代如何重构代码？",
+      "summary": "对于程序员而言，重构代码是绕不过去的话题。众所周知，随着业务的迭代，设计之初的代码架构总有一天是无法满足要求的。",
+      "tags": [
+        "AI重构",
+        "工程方法论",
+        "验收标准"
+      ],
+      "reading_minutes": 8,
+      "file": "posts/ai-refactoring.md",
+      "route": "/posts/ai-refactoring/",
+      "cover": "assets/images/ai-refactoring/agent-loop.webp",
+      "cards": [],
+      "references": []
+    },
+    {
+      "slug": "context-engineering-claude5",
+      "kind": "cards",
+      "date": "2026-07-25",
+      "title": "Claude 官方删掉 80% 提示词",
+      "summary": "Anthropic 官方博客讲了一件反直觉的事：他们把 Claude Code 的系统提示词删掉 80% 以上，代码评测没有可测量的下降。 原因是过去那些细致的约束，本来就是给能力较弱的模型打的补丁；模型判断力上来之后，补丁反而成了负债， 互相打架的指令还要额外消耗推理。这篇把官方给的六条「以前 → 现在」和四层配置怎么写整理了一遍， 最后是三件今天就能做的事。",
+      "tags": [
+        "ClaudeCode",
+        "上下文工程",
+        "CLAUDE.md"
+      ],
+      "reading_minutes": 4,
+      "file": "notes/context-engineering-claude5.md",
+      "route": "/notes/context-engineering-claude5/",
+      "cover": "assets/cards/context-engineering-claude5/card-01.webp",
+      "cards": [
+        "assets/cards/context-engineering-claude5/card-01.webp",
+        "assets/cards/context-engineering-claude5/card-02.webp",
+        "assets/cards/context-engineering-claude5/card-03.webp",
+        "assets/cards/context-engineering-claude5/card-04.webp",
+        "assets/cards/context-engineering-claude5/card-05.webp",
+        "assets/cards/context-engineering-claude5/card-06.webp",
+        "assets/cards/context-engineering-claude5/card-07.webp"
+      ],
+      "references": [],
+      "caption_file": "notes/context-engineering-claude5.caption.md"
+    },
+    {
+      "slug": "cc-auto-mode",
+      "kind": "cards",
+      "date": "2026-07-18",
+      "title": "Claude Code 最被低估的功能",
+      "summary": "官方数据：用户批准了 93% 的权限弹窗——问得太多，等于没问。Auto Mode 在「每步都问」和 「全部跳过」之间放了个智能门卫：分类器只在真危险时拦、更能防 prompt injection、还懂上下文。 这篇讲清它的机制、怎么开、为什么 Anthropic 员工说它是被大多数开发者忽略的功能。",
+      "tags": [
+        "ClaudeCode",
+        "AutoMode",
+        "权限机制"
+      ],
+      "reading_minutes": 3,
+      "file": "notes/cc-auto-mode.md",
+      "route": "/notes/cc-auto-mode/",
+      "cover": "assets/cards/cc-auto-mode/card-01.webp",
+      "cards": [
+        "assets/cards/cc-auto-mode/card-01.webp",
+        "assets/cards/cc-auto-mode/card-02.webp",
+        "assets/cards/cc-auto-mode/card-03.webp",
+        "assets/cards/cc-auto-mode/card-04.webp",
+        "assets/cards/cc-auto-mode/card-05.webp",
+        "assets/cards/cc-auto-mode/card-06.webp"
+      ],
+      "references": [
+        {
+          "label": "Auto mode 官方博客",
+          "url": "https://claude.com/blog/auto-mode"
+        },
+        {
+          "label": "权限模式官方文档",
+          "url": "https://code.claude.com/docs/en/permission-modes"
+        },
+        {
+          "label": "工程博客（分类器原理、93% 数据）",
+          "url": "https://www.anthropic.com/engineering/claude-code-auto-mode"
+        }
+      ],
+      "caption_file": "notes/cc-auto-mode.caption.md"
+    },
+    {
+      "slug": "cc-agentic-loop",
+      "kind": "cards",
+      "date": "2026-07-17",
+      "title": "拆解 Claude Code 的引擎",
+      "summary": "prompt 写得再花哨，真正驱动 agent 干活的是 agentic loop 这个循环。这篇拆开 Claude Code 的引擎： 循环的四步怎么转、permissions 三档规则怎么当刹车、配置层级谁说了算、skills 怎么把重复动作固化下来。 看完你会从「写 prompt 的人」升级成「管循环的人」。",
+      "tags": [
+        "ClaudeCode",
+        "AgenticLoop",
+        "底层原理"
+      ],
+      "reading_minutes": 4,
+      "file": "notes/cc-agentic-loop.md",
+      "route": "/notes/cc-agentic-loop/",
+      "cover": "assets/cards/cc-agentic-loop/card-01.webp",
+      "cards": [
+        "assets/cards/cc-agentic-loop/card-01.webp",
+        "assets/cards/cc-agentic-loop/card-02.webp",
+        "assets/cards/cc-agentic-loop/card-03.webp",
+        "assets/cards/cc-agentic-loop/card-04.webp",
+        "assets/cards/cc-agentic-loop/card-05.webp",
+        "assets/cards/cc-agentic-loop/card-06.webp",
+        "assets/cards/cc-agentic-loop/card-07.webp",
+        "assets/cards/cc-agentic-loop/card-08.webp",
+        "assets/cards/cc-agentic-loop/card-09.webp",
+        "assets/cards/cc-agentic-loop/card-10.webp",
+        "assets/cards/cc-agentic-loop/card-11.webp"
+      ],
+      "references": [
+        {
+          "label": "Building Effective Agents（官方，agent = LLM 在循环中用工具）",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents"
+        },
+        {
+          "label": "Agent SDK 四步循环（官方）",
+          "url": "https://claude.com/blog/building-agents-with-the-claude-agent-sdk"
+        },
+        {
+          "label": "Permissions 官方文档（deny→ask→allow、层级合并）",
+          "url": "https://code.claude.com/docs/en/permissions"
+        },
+        {
+          "label": "Settings 层级（官方）",
+          "url": "https://code.claude.com/docs/en/settings"
+        },
+        {
+          "label": "《The Unreasonable Effectiveness of an LLM Agent Loop》（9 行循环）",
+          "url": "https://sketch.dev/blog/agent-loop"
+        },
+        {
+          "label": "Thorsten Ball《How to Build an Agent》",
+          "url": "https://ampcode.com/notes/how-to-build-an-agent"
+        }
+      ],
+      "caption_file": "notes/cc-agentic-loop.caption.md"
+    },
+    {
+      "slug": "cc-internals",
+      "kind": "cards",
+      "date": "2026-07-16",
+      "title": "按下回车，Claude 做了什么？",
+      "summary": "在 Claude Code 里敲一句话按下回车，背后其实是一次精密的「组装」：工具清单、系统提示词、环境信息、 对话历史打包成一个大 prompt 发给模型。这篇拆解它的完整机制——为什么说模型是「失忆」的、 CLAUDE.md 为什么有用、上下文为什么会爆。理解这套原理，是用好一切 AI 编程工具的地基。",
+      "tags": [
+        "ClaudeCode",
+        "Harness",
+        "底层原理"
+      ],
+      "reading_minutes": 4,
+      "file": "notes/cc-internals.md",
+      "route": "/notes/cc-internals/",
+      "cover": "assets/cards/cc-internals/card-01.webp",
+      "cards": [
+        "assets/cards/cc-internals/card-01.webp",
+        "assets/cards/cc-internals/card-02.webp",
+        "assets/cards/cc-internals/card-03.webp",
+        "assets/cards/cc-internals/card-04.webp",
+        "assets/cards/cc-internals/card-05.webp",
+        "assets/cards/cc-internals/card-06.webp",
+        "assets/cards/cc-internals/card-07.webp",
+        "assets/cards/cc-internals/card-08.webp"
+      ],
+      "references": [
+        {
+          "label": "Messages API 无状态（官方）",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/working-with-messages"
+        },
+        {
+          "label": "How Claude Code works（官方，harness 定位）",
+          "url": "https://code.claude.com/docs/en/how-claude-code-works"
+        },
+        {
+          "label": "上下文窗口交互式图解（官方，各部分 token 量级）",
+          "url": "https://code.claude.com/docs/en/context-window"
+        },
+        {
+          "label": "Agent Skills 与渐进式披露（官方工程博客）",
+          "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills"
+        },
+        {
+          "label": "社区深度拆解（system prompt 30+ 组件动态拼装）",
+          "url": "https://www.dbreunig.com/2026/04/04/how-claude-code-builds-a-system-prompt.html"
+        },
+        {
+          "label": "各内置工具描述原文",
+          "url": "https://github.com/Piebald-AI/claude-code-system-prompts"
+        }
+      ],
+      "caption_file": "notes/cc-internals.caption.md"
+    },
+    {
+      "slug": "marp-intro",
+      "kind": "cards",
+      "date": "2026-05-20",
+      "title": "如何生成好看的文字图片",
+      "summary": "发现一个宝藏工具 Marp：用 Markdown 写一份文档，一行命令批量生成小红书风格的图卡，内容与样式分离，告别 PPT 拖框对齐。",
+      "tags": [
+        "Marp",
+        "Markdown",
+        "效率工具"
+      ],
+      "reading_minutes": 1,
+      "file": "notes/marp-intro.md",
+      "route": "/notes/marp-intro/",
+      "cover": "assets/cards/marp-intro/card-01.webp",
+      "cards": [
+        "assets/cards/marp-intro/card-01.webp",
+        "assets/cards/marp-intro/card-02.webp",
+        "assets/cards/marp-intro/card-03.webp",
+        "assets/cards/marp-intro/card-04.webp",
+        "assets/cards/marp-intro/card-05.webp",
+        "assets/cards/marp-intro/card-06.webp",
+        "assets/cards/marp-intro/card-07.webp",
+        "assets/cards/marp-intro/card-08.webp"
+      ],
+      "references": [],
+      "caption_file": "notes/marp-intro.caption.md"
+    },
+    {
+      "slug": "mac-claude-3-ways",
+      "kind": "cards",
+      "date": "2026-05-19",
+      "title": "Mac 用 Claude 的 3 种方式",
+      "summary": "Mac 用 Claude 不止网页聊天：整理了桌面 App、VSCode 插件、终端 Claude Code 3 种打开方式，附 30 秒安装教程与真实使用场景。",
+      "tags": [
+        "Claude",
+        "ClaudeCode",
+        "Mac效率",
+        "AI工具"
+      ],
+      "reading_minutes": 3,
+      "file": "notes/mac-claude-3-ways.md",
+      "route": "/notes/mac-claude-3-ways/",
+      "cover": "assets/cards/mac-claude-3-ways/card-01.webp",
+      "cards": [
+        "assets/cards/mac-claude-3-ways/card-01.webp",
+        "assets/cards/mac-claude-3-ways/card-02.webp",
+        "assets/cards/mac-claude-3-ways/card-03.webp",
+        "assets/cards/mac-claude-3-ways/card-04.webp",
+        "assets/cards/mac-claude-3-ways/card-05.webp",
+        "assets/cards/mac-claude-3-ways/card-06.webp",
+        "assets/cards/mac-claude-3-ways/card-07.webp",
+        "assets/cards/mac-claude-3-ways/card-08.webp",
+        "assets/cards/mac-claude-3-ways/card-09.webp"
+      ],
+      "references": [],
+      "caption_file": "notes/mac-claude-3-ways.caption.md"
+    }
+  ]
+}
