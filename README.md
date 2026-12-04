@@ -4,7 +4,7 @@
 
 - **在线阅读（推荐，支持明暗切换与滑卡浏览）**：[https://jddcai.com](https://jddcai.com)
 - **LLM 索引**：[`llms.txt`](https://jddcai.com/llms.txt)
-- **当前收录**：共 9 篇（深度长文 2 篇 · 图文手记 7 篇）
+- **当前收录**：共 10 篇（深度长文 2 篇 · 图文手记 8 篇）
 
 ---
 
@@ -12,6 +12,7 @@
 
 | 日期 | 体裁 | 标题 | 摘要 |
 |---|---|---|---|
+| `2026-12-04` | 图文 · 5P | [agy 额度别等用完才发现](notes/agy-statusline-quota.md) | 用 agy 跑长任务，额度经常用到一半才发现见底。官方 /usage 能查，但要停下来敲命令。 我写了个状态栏脚本，把 5 小时额度、周… |
 | `2026-11-28` | 图文 · 5P | [两个我都装了，其实一个就够](notes/gemini-vs-antigravity.md) | 黑五充了 Google AI Pro，第一步就卡住：Gemini 和 Antigravity 两个 app 到底装哪个？查了一圈才知道，… |
 | `2026-08-08` | 深度长文 | [AI 写得越快，为什么越该优化流程？](posts/optimize-workflow-not-code.md) | 2026 年 7 月，Anthropic 复盘了一次用 Claude Code 完成的大规模代码重构：Bun 的创始人把大约 100 万… |
 | `2026-08-01` | 深度长文 | [AI 时代如何重构代码？](posts/ai-refactoring.md) | 对于程序员而言，重构代码是绕不过去的话题。众所周知，随着业务的迭代，设计之初的代码架构总有一天是无法满足要求的。 |

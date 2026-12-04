@@ -3,6 +3,45 @@
   "repo_url": "https://github.com/jddcai/ai-engineering-notes",
   "articles": [
     {
+      "slug": "agy-statusline-quota",
+      "kind": "cards",
+      "date": "2026-12-04",
+      "title": "agy 额度别等用完才发现",
+      "summary": "用 agy 跑长任务，额度经常用到一半才发现见底。官方 /usage 能查，但要停下来敲命令。 我写了个状态栏脚本，把 5 小时额度、周额度、重置倒计时和上下文用量一直显示在输入框下方。 脚本只读 agy 传给状态栏的数据，不读本地文件、不读凭据、不联网。 仓库里的 README 有安装步骤，Claude Code 也有一份同格式的。",
+      "tags": [
+        "Antigravity",
+        "反重力",
+        "agy",
+        "AI编程"
+      ],
+      "reading_minutes": 3,
+      "file": "notes/agy-statusline-quota.md",
+      "route": "/notes/agy-statusline-quota/",
+      "cover": "assets/cards/agy-statusline-quota/card-01.webp",
+      "cards": [
+        "assets/cards/agy-statusline-quota/card-01.webp",
+        "assets/cards/agy-statusline-quota/card-02.webp",
+        "assets/cards/agy-statusline-quota/card-03.webp",
+        "assets/cards/agy-statusline-quota/card-04.webp",
+        "assets/cards/agy-statusline-quota/card-05.webp"
+      ],
+      "references": [
+        {
+          "label": "Antigravity CLI 官方文档 Status line",
+          "url": "https://www.antigravity.google/docs/cli/statusline"
+        },
+        {
+          "label": "Antigravity CLI 官方文档 /statusline 命令",
+          "url": "https://www.antigravity.google/docs/cli/commands/statusline"
+        },
+        {
+          "label": "脚本仓库 jddcai/ai-cli-kit",
+          "url": "https://github.com/jddcai/ai-cli-kit"
+        }
+      ],
+      "caption_file": "notes/agy-statusline-quota.caption.md"
+    },
+    {
       "slug": "gemini-vs-antigravity",
       "kind": "cards",
       "date": "2026-11-28",
@@ -42,7 +81,7 @@
       "reading_minutes": 8,
       "file": "posts/optimize-workflow-not-code.md",
       "route": "/posts/optimize-workflow-not-code/",
-      "cover": "assets/images/optimize-workflow-not-code/fix-output-vs-process.webp",
+      "cover": "assets/images/optimize-workflow-not-code/context-hub.webp",
       "cards": [],
       "references": []
     },
@@ -60,7 +99,7 @@
       "reading_minutes": 8,
       "file": "posts/ai-refactoring.md",
       "route": "/posts/ai-refactoring/",
-      "cover": "assets/images/ai-refactoring/refactor-pipeline.webp",
+      "cover": "assets/images/ai-refactoring/agent-loop.webp",
       "cards": [],
       "references": []
     },
