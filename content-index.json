@@ -3,6 +3,41 @@
   "repo_url": "https://github.com/jddcai/ai-engineering-notes",
   "articles": [
     {
+      "slug": "agy-nano-banana-3-verify",
+      "kind": "cards",
+      "date": "2026-12-09",
+      "title": "我用一张透明图，测出 agy 切了新模型",
+      "summary": "Nano Banana 3 刚发布，官方说 agy 已集成，但界面里找不到切换入口，生图走内置 image-generator 子代理，无从知晓底层模型。 解法很简单：用新模型独有的原生透明背景 PNG 能力做探针，顺手让 AI 检查 alpha 通道并报结果，一段 Prompt 一步确认。 完整 Prompt 在图卡里，直接复制发给 agy 就能测。",
+      "tags": [
+        "GoogleAntigravity",
+        "NanoBanana3",
+        "AI生图",
+        "AI编程工具"
+      ],
+      "reading_minutes": 3,
+      "file": "notes/agy-nano-banana-3-verify.md",
+      "route": "/notes/agy-nano-banana-3-verify/",
+      "cover": "assets/cards/agy-nano-banana-3-verify/card-01.webp",
+      "cards": [
+        "assets/cards/agy-nano-banana-3-verify/card-01.webp",
+        "assets/cards/agy-nano-banana-3-verify/card-02.webp",
+        "assets/cards/agy-nano-banana-3-verify/card-03.webp",
+        "assets/cards/agy-nano-banana-3-verify/card-04.webp",
+        "assets/cards/agy-nano-banana-3-verify/card-05.webp"
+      ],
+      "references": [
+        {
+          "label": "Google 官方博客 — Nano Banana 3 brings precise creative control to your images",
+          "url": "https://blog.google"
+        },
+        {
+          "label": "Google Antigravity 官方页面",
+          "url": "https://antigravity.google"
+        }
+      ],
+      "caption_file": "notes/agy-nano-banana-3-verify.caption.md"
+    },
+    {
       "slug": "build-geo-personal-site",
       "kind": "essay",
       "date": "2026-12-04",
@@ -12,7 +47,7 @@
       "reading_minutes": 5,
       "file": "posts/build-geo-personal-site.md",
       "route": "/posts/build-geo-personal-site/",
-      "cover": "assets/images/build-geo-personal-site/site-workflow-overview.webp",
+      "cover": "assets/images/build-geo-personal-site/card-geo-dual-layer.webp",
       "cards": [],
       "references": [
         {
@@ -100,7 +135,7 @@
       "reading_minutes": 8,
       "file": "posts/optimize-workflow-not-code.md",
       "route": "/posts/optimize-workflow-not-code/",
-      "cover": "assets/images/optimize-workflow-not-code/fix-output-vs-process.webp",
+      "cover": "assets/images/optimize-workflow-not-code/context-hub.webp",
       "cards": [],
       "references": []
     },
@@ -118,7 +153,7 @@
       "reading_minutes": 8,
       "file": "posts/ai-refactoring.md",
       "route": "/posts/ai-refactoring/",
-      "cover": "assets/images/ai-refactoring/refactor-pipeline.webp",
+      "cover": "assets/images/ai-refactoring/agent-loop.webp",
       "cards": [],
       "references": []
     },
