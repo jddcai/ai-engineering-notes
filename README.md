@@ -4,7 +4,7 @@
 
 - **在线阅读（推荐，支持明暗切换与滑卡浏览）**：[https://jddcai.com](https://jddcai.com)
 - **LLM 索引**：[`llms.txt`](https://jddcai.com/llms.txt)
-- **当前收录**：共 12 篇（深度长文 3 篇 · 图文手记 9 篇）
+- **当前收录**：共 13 篇（深度长文 3 篇 · 图文手记 10 篇）
 
 ---
 
@@ -12,9 +12,14 @@
 
 | 日期 | 体裁 | 标题 | 摘要 |
 |---|---|---|---|
+| `2026-12-14` | 图文 · 8P | [我让3个AI画齐白石，GPT画出了兔头猫](notes/ai-ink-cat-goose.md) | 我让 Opus、Gemini、GPT 三个 AI 模仿齐白石的《墨虾图》，画一张猫和大鹅对视、准备打架的图，给的是同一句话。
+
+结果差很… |
 | `2026-12-09` | 图文 · 5P | [我用一张透明图，测出 agy 切了新模型](notes/agy-nano-banana-3-verify.md) | Nano Banana 3 刚发布，官方说 agy 已集成，但界面里找不到切换入口，生图走内置 image-generator 子代理，… |
 | `2026-12-04` | 深度长文 | [用 AI 搭建个人网站全复盘：选型、分仓发布与 GEO 收录](posts/build-geo-personal-site.md) | 从零用 AI 搭一个能被搜索引擎和 AI 读到的个人站，到底要配哪些东西？本文按选型、发布、GEO 三个环节，整理了一套轻量、可迁移的静… |
-| `2026-12-04` | 图文 · 5P | [agy 额度别等用完才发现](notes/agy-statusline-quota.md) | 用 agy 跑长任务，额度经常用到一半才发现见底。官方 /usage 能查，但要停下来敲命令。 我写了个状态栏脚本，把 5 小时额度、周… |
+| `2026-12-04` | 图文 · 5P | [agy 额度别等用完才发现](notes/agy-statusline-quota.md) | 用 agy 跑长任务，额度经常用到一半才发现见底。官方 /usage 能查，但要停下来敲命令。
+
+我写了个状态栏脚本，把 5 小时额度、… |
 | `2026-11-28` | 图文 · 5P | [两个我都装了，其实一个就够](notes/gemini-vs-antigravity.md) | 黑五充了 Google AI Pro，第一步就卡住：Gemini 和 Antigravity 两个 app 到底装哪个？查了一圈才知道，… |
 | `2026-08-08` | 深度长文 | [AI 写得越快，为什么越该优化流程？](posts/optimize-workflow-not-code.md) | 2026 年 7 月，Anthropic 复盘了一次用 Claude Code 完成的大规模代码重构：Bun 的创始人把大约 100 万… |
 | `2026-08-01` | 深度长文 | [AI 时代如何重构代码？](posts/ai-refactoring.md) | 对于程序员而言，重构代码是绕不过去的话题。众所周知，随着业务的迭代，设计之初的代码架构总有一天是无法满足要求的。 |
