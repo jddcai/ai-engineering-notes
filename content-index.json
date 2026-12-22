@@ -3,6 +3,46 @@
   "repo_url": "https://github.com/jddcai/ai-engineering-notes",
   "articles": [
     {
+      "slug": "opus-5-6-delegation",
+      "kind": "cards",
+      "date": "2026-12-22",
+      "title": "我的 CLAUDE.md，少写了一条",
+      "summary": "Opus 5.6 能接更大的活，也比 5.5 更爱检查，有些任务会更慢。\n\n官方的使用建议有十来条，我挑出派活时马上能用的：写清目标和验收方式，步骤留给它；有图直接给图；提前说好检查到什么程度。\n\n我拿自己的 CLAUDE.md 对了一遍，发现只写了「要验证」，没写验证几次。旧规则也可以用 /doctor prompt-audit 查一遍。\n\n最后一张是派活模板，可以照着填。",
+      "tags": [
+        "Claude",
+        "Opus",
+        "ClaudeCode",
+        "AI编程"
+      ],
+      "reading_minutes": 4,
+      "file": "notes/opus-5-6-delegation.md",
+      "route": "/notes/opus-5-6-delegation/",
+      "cover": "assets/cards/opus-5-6-delegation/card-01.webp",
+      "cards": [
+        "assets/cards/opus-5-6-delegation/card-01.webp",
+        "assets/cards/opus-5-6-delegation/card-02.webp",
+        "assets/cards/opus-5-6-delegation/card-03.webp",
+        "assets/cards/opus-5-6-delegation/card-04.webp",
+        "assets/cards/opus-5-6-delegation/card-05.webp",
+        "assets/cards/opus-5-6-delegation/card-06.webp"
+      ],
+      "references": [
+        {
+          "label": "Getting the most out of Opus 5.6（claude.dev Blog）",
+          "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+        },
+        {
+          "label": "Claude Code 官方文档 Skills",
+          "url": "https://code.claude.com/docs/en/skills"
+        },
+        {
+          "label": "Claude Code CHANGELOG",
+          "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+        }
+      ],
+      "caption_file": "notes/opus-5-6-delegation.caption.md"
+    },
+    {
       "slug": "ai-ink-cat-goose",
       "kind": "cards",
       "date": "2026-12-14",
@@ -76,7 +116,7 @@
       "reading_minutes": 5,
       "file": "posts/build-geo-personal-site.md",
       "route": "/posts/build-geo-personal-site/",
-      "cover": "assets/images/build-geo-personal-site/site-workflow-overview.webp",
+      "cover": "assets/images/build-geo-personal-site/card-geo-dual-layer.webp",
       "cards": [],
       "references": [
         {
@@ -164,7 +204,7 @@
       "reading_minutes": 8,
       "file": "posts/optimize-workflow-not-code.md",
       "route": "/posts/optimize-workflow-not-code/",
-      "cover": "assets/images/optimize-workflow-not-code/fix-output-vs-process.webp",
+      "cover": "assets/images/optimize-workflow-not-code/context-hub.webp",
       "cards": [],
       "references": []
     },
@@ -182,7 +222,7 @@
       "reading_minutes": 8,
       "file": "posts/ai-refactoring.md",
       "route": "/posts/ai-refactoring/",
-      "cover": "assets/images/ai-refactoring/refactor-pipeline.webp",
+      "cover": "assets/images/ai-refactoring/agent-loop.webp",
       "cards": [],
       "references": []
     },
